@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Godwin Victor | M.Sc. Aerospace Engineering &amp; X-Wing UAS Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#profile" class="brand" data-stage-link="profile">
+        GODWIN<span>VICTOR</span>
+        <span class="brand-sub">M.Sc. Aerospace Engineering</span>
+      </a>
+
+      <nav class="stage-tabs" aria-label="Portfolio Stages">
+        <button type="button" class="stage-tab is-active" data-stage="profile">Profile</button>
+        <button type="button" class="stage-tab" data-stage="xwing">X-Wing Platform</button>
+        <button type="button" class="stage-tab" data-stage="learn">Learn by Doing</button>
+        <button type="button" class="link-btn" id="openContactModal">Contact &amp; Legal</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="stage-shell">
+    <div class="container">
+      <!-- =========================================================
+           STAGE 1: PROFILE
+           ========================================================= -->
+      <section id="stage-profile" class="stage-panel is-visible is-shown" aria-label="Profile">
+        <div class="hero-banner">
+          <p class="eyebrow">TU BRAUNSCHWEIG &bull; AEROSPACE STRUCTURES &amp; AUTONOMOUS SYSTEMS</p>
+          <h1>Godwin Victor — M.Sc. Aerospace Engineering</h1>
+          <p class="lead">
+            Combining structural design, simulation, and hands-on prototyping—from commercial airframe structures and manufacturing analysis to scaling a portable foldable X-wing loitering UAS into a startup platform.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-stage="xwing">Explore X-Wing Platform &rarr;</button>
+            <button type="button" class="btn btn-secondary" data-stage="learn">Learn by Doing (CAD &amp; Files) &rarr;</button>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="pill">EDUCATION</span>
+            <h3>M.Sc. Aerospace Engineering</h3>
+            <p class="muted">TU Braunschweig — focus on aerospace structures, lightweight mechanics, simulation, and rapid physical prototyping.</p>
+          </article>
+          <article class="card">
+            <span class="pill">CORE FOCUS</span>
+            <h3>Foldable Loitering UAS</h3>
+            <p class="muted">Building a transportable X-wing UAS with GPS-denied SLAM navigation, hybrid or micro jet options, and satellite data survival.</p>
+          </article>
+          <article class="card">
+            <span class="pill">HANDS-ON CAD</span>
+            <h3>Design to Prototype</h3>
+            <p class="muted">Parametric CAD, FEA validation, and physical builds—preparing structured CAD packages for learning and 3D printing.</p>
+          </article>
+        </div>
+
+        <!-- Expandable Experience, Skills & Completed Projects -->
+        <div class="expand-drawer">
+          <button type="button" class="drawer-toggle" id="toggleExperienceDrawer" aria-expanded="false" aria-controls="experienceDrawerBody">
+            <span>Industry, Research &amp; Engineering Experience (Roles, Skills &amp; Completed Projects)</span>
+            <span class="drawer-chevron">&#9660;</span>
+          </button>
+          <div class="drawer-body" id="experienceDrawerBody">
+            <div class="grid-2" style="margin-bottom: 14px;">
+              <div class="card card-nested">
+                <span class="pill">EXPERIENCE &amp; RESEARCH</span>
+                <h3>Previous Roles</h3>
+                <p class="muted"><strong>Airbus Operations:</strong> A350F main deck cargo door concept generation, CATIA V5 modeling, hand calculations, and trade-off analysis (NDA-bound details withheld).</p>
+                <p class="muted"><strong>Fraunhofer IPT:</strong> Turbine disk forming workflow following ISO 9001, Siemens NX &amp; ANSYS simulation, and Contour Method / Wire EDM residual stress evaluation.</p>
+                <p class="muted"><strong>DLR:</strong> Gradient-based stringer optimization for hydrogen-powered aircraft structural weight and load efficiency.</p>
+              </div>
+
+              <div class="card card-nested">
+                <span class="pill">EXPERTISE</span>
+                <h3>Skills &amp; Tools</h3>
+                <p class="muted">Structural layout, GD&amp;T (ASME Y14.5), FEA/simulation, and additive/subtractive prototyping.</p>
+                <div class="tag-list">
+                  <span class="chip">CATIA V5</span>
+                  <span class="chip">Creo 12.4</span>
+                  <span class="chip">Siemens NX</span>
+                  <span class="chip">Fusion 360</span>
+                  <span class="chip">ANSYS</span>
+                  <span class="chip">ISO 9001 &amp; GD&amp;T</span>
+                  <span class="chip">3D Printing &amp; Test Benches</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="card card-nested">
+              <span class="pill">COMPLETED PROJECTS</span>
+              <h3>Selected Engineering &amp; Prototype Work</h3>
+              <p class="muted"><strong>A320-Scale Fuselage Panel &amp; Omega Stringers:</strong> Semi-monocoque layout in Creo 12.4 tuned for bending stiffness, buckling resistance, and aerospace fastening standards.</p>
+              <p class="muted"><strong>A320 Gooseneck Hinge Bracket &amp; Optical Sensor Cover:</strong> ATA Chapter 52 inspired hinge geometry and multi-part sensor cover assembly with mechanical actuation.</p>
+              <p class="muted"><strong>Bio-Inspired Lunar Spring-Wheel &amp; RG 15 Icing / Composite NDT:</strong> Fibonacci spring-wheel FEA &amp; 3D-printed test bench, RG 15 airfoil icing chamber tests (-15 &deg;C, 40 m/s), ultrasonic composite NDT, packaging cobot end-effector, and 4-DOF desktop robotic arm.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           STAGE 2: X-WING PLATFORM (Foldable Loitering UAS)
+           ========================================================= -->
+      <section id="stage-xwing" class="stage-panel" aria-label="X-Wing Platform">
+        <div class="hero-banner">
+          <p class="eyebrow">STARTUP &amp; CORE PLATFORM &bull; FOLDABLE LOITERING UAS</p>
+          <h1>X-Wing Platform — Foldable Loitering UAS</h1>
+          <p class="lead">
+            Engineered for compact transport and rapid deployment into a loitering intelligence platform with GPS-denied SLAM, hybrid or micro jet propulsion options, and hardware that relays mission data via satellite to the ground even if the airframe fails.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="toggleRoadmapDrawer" aria-expanded="false" aria-controls="roadmapDrawerBody">
+              Show / Hide May 2026 – May 2028 Roadmap Graph
+            </button>
+            <button type="button" class="btn btn-secondary" data-stage="learn">Next: Learn by Doing &rarr;</button>
+          </div>
+        </div>
+
+        <!-- OPEN IMAGE & MEDIA SLOTS FOR YOUR X-WING RENDERS / PHOTOS -->
+        <div class="grid-3">
+          <article class="card">
+            <span class="pill">AIRFRAME &amp; DEPLOYMENT</span>
+            <h3>Foldable X-Wing &amp; VTOL / Launch</h3>
+            <div class="media-slot">
+              <!-- TO ADD YOUR IMAGE: Replace the placeholder div below with:
+                   <img src="assets/images/xwing-airframe.jpg" alt="Foldable X-Wing Airframe" /> -->
+              <div class="media-placeholder">
+                <strong>[Image Slot: X-Wing Airframe / Wireframe]</strong>
+                <span>Drop file in <code>assets/images/xwing-airframe.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Compact folded transport geometry unfolding into an X-wing configuration for persistent loitering, ISR payload carriage, and rapid field readiness.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">NAVIGATION &amp; PROPULSION</span>
+            <h3>Non-GPS SLAM + Hybrid / Micro Jet</h3>
+            <div class="media-slot">
+              <!-- TO ADD YOUR IMAGE: Replace the placeholder div below with:
+                   <img src="assets/images/xwing-propulsion.jpg" alt="Hybrid & Micro Jet Propulsion" /> -->
+              <div class="media-placeholder">
+                <strong>[Image Slot: Propulsion &amp; SLAM Layout]</strong>
+                <span>Drop file in <code>assets/images/xwing-propulsion.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Vision/LiDAR/IMU SLAM for GPS-denied operation, paired with selectable hybrid endurance or micro jet propulsion and power/electronics integration.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">FAIL-SAFE TELEMETRY</span>
+            <h3>Satellite Data Relay Hardware</h3>
+            <div class="media-slot">
+              <!-- TO ADD YOUR IMAGE: Replace the placeholder div below with:
+                   <img src="assets/images/xwing-satcom.jpg" alt="Satellite Data Relay Architecture" /> -->
+              <div class="media-placeholder">
+                <strong>[Image Slot: Satellite Relay Diagram]</strong>
+                <span>Drop file in <code>assets/images/xwing-satcom.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Dedicated satellite-linked relay module streams critical data off-board to satellite and ground so intelligence survives even in a platform failure.</p>
+          </article>
+        </div>
+
+        <!-- Hidden by Default Roadmap Graph Drawer -->
+        <div class="expand-drawer">
+          <button type="button" class="drawer-toggle" id="drawerRoadmapHeader" aria-expanded="false" aria-controls="roadmapDrawerBody">
+            <span>Progress Roadmap Graph (May 2026 – May 2028) — Expand to Inspect</span>
+            <span class="drawer-chevron">&#9660;</span>
+          </button>
+          <div class="drawer-body" id="roadmapDrawerBody">
+            <div class="graph-box">
+              <div class="graph-toolbar">
+                <span class="muted"><strong>Current Stage:</strong> Concept &amp; Architecture Definition (Airframe, Power, Components, Electronics, Payloads, Wing Configuration, VTOL)</span>
+                <span class="muted">Move cursor across the graph to inspect phases</span>
+              </div>
+
+              <svg id="roadmapSvg" class="roadmap-svg" viewBox="0 0 880 210" role="img" aria-label="Interactive roadmap graph from May 2026 to May 2028">
+                <line x1="56" y1="172" x2="844" y2="172" stroke="#cbd5e1" stroke-width="1.5" />
+                <line x1="56" y1="24" x2="56" y2="172" stroke="#cbd5e1" stroke-width="1.5" />
+                <g id="roadmapGrid"></g>
+                <polyline id="roadmapLine" fill="none" stroke="#e74c3c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+                <g id="roadmapNodes"></g>
+                <line id="scrubLine" x1="56" y1="22" x2="56" y2="172" stroke="#0f4c81" stroke-width="1.5" stroke-dasharray="4 4" />
+              </svg>
+
+              <div class="graph-readout" id="roadmapReadout">
+                <div class="graph-readout-top">
+                  <span class="graph-title" id="readoutTitle">May 2026 — Concept &amp; Architecture Definition (Current)</span>
+                  <span class="graph-date" id="readoutDate">May 2026</span>
+                </div>
+                <p class="muted" id="readoutDetail">
+                  Defining airframe, power, components, electronics, payloads, wing configuration, and VTOL architecture for the foldable X-wing UAS.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           STAGE 3: LEARN BY DOING (Open Upload/Download Placeholders)
+           ========================================================= -->
+      <section id="stage-learn" class="stage-panel" aria-label="Learn by Doing">
+        <div class="hero-banner">
+          <p class="eyebrow">LEARN BY DOING &bull; CAD MODELS, RENDERS &amp; DOWNLOADABLE FILES</p>
+          <h1>Learn by Doing — CAD Models &amp; Files</h1>
+          <p class="lead">
+            Open slots ready for your CAD renders, 3D-printable assemblies, and engineering files. Upload your images to <code>assets/images/</code> and your CAD/ZIP packages to <code>assets/files/</code> as you finish them.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="openInquiryFromLearn">Request Release Notification</button>
+            <button type="button" class="btn btn-secondary" data-stage="profile">&larr; Back to Profile</button>
+          </div>
+        </div>
+
+        <!-- OPEN IMAGE & FILE PLACEHOLDER CARDS -->
+        <div class="grid-3">
+          <article class="card">
+            <span class="pill">CAD PACKAGE 01 &bull; PLACEHOLDER</span>
+            <h3>Foldable X-Wing Hinge &amp; Arm CAD</h3>
+            <div class="media-slot">
+              <!-- Replace placeholder with: <img src="assets/images/cad-hinge.jpg" alt="Foldable X-Wing Hinge CAD" /> -->
+              <div class="media-placeholder">
+                <strong>[CAD Preview Image Placeholder]</strong>
+                <span><code>assets/images/cad-hinge.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Paid CAD model for learning folding kinematics, tolerance fits, and 3D-printed structural test sections (STEP / STL).</p>
+            <div class="file-slot-footer">
+              <span class="price-tag">Paid CAD Pack &bull; File Pending</span>
+              <!-- When ready, replace href="#" with your checkout link or "assets/files/xwing-hinge.zip" -->
+              <a href="#upload-pending" class="btn btn-secondary btn-sm" onclick="return false;">Add File / Checkout Link</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="pill">CAD PACKAGE 02 &bull; PLACEHOLDER</span>
+            <h3>Aerospace Bracket &amp; Sensor Mount CAD</h3>
+            <div class="media-slot">
+              <!-- Replace placeholder with: <img src="assets/images/cad-bracket.jpg" alt="Aerospace Bracket CAD" /> -->
+              <div class="media-placeholder">
+                <strong>[CAD Preview Image Placeholder]</strong>
+                <span><code>assets/images/cad-bracket.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Paid CAD &amp; 2D drawing package focused on practical mechanical joints, sensor housings, and print orientation.</p>
+            <div class="file-slot-footer">
+              <span class="price-tag">Paid CAD Pack &bull; File Pending</span>
+              <a href="#upload-pending" class="btn btn-secondary btn-sm" onclick="return false;">Add File / Checkout Link</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="pill">CAD PACKAGE 03 &bull; PLACEHOLDER</span>
+            <h3>Mechanism &amp; Actuator Assembly CAD</h3>
+            <div class="media-slot">
+              <!-- Replace placeholder with: <img src="assets/images/cad-mechanism.jpg" alt="Mechanism Assembly CAD" /> -->
+              <div class="media-placeholder">
+                <strong>[CAD Preview Image Placeholder]</strong>
+                <span><code>assets/images/cad-mechanism.jpg</code></span>
+              </div>
+            </div>
+            <p class="muted">Paid CAD model covering multi-part linkages, bearing fits, and desktop 3D-printed hardware builds.</p>
+            <div class="file-slot-footer">
+              <span class="price-tag">Paid CAD Pack &bull; File Pending</span>
+              <a href="#upload-pending" class="btn btn-secondary btn-sm" onclick="return false;">Add File / Checkout Link</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- OPEN GALLERY & DIRECT FILE REPOSITORY SECTION (ALWAYS OPEN FOR UPLOADS) -->
+        <div class="open-upload-panel">
+          <div class="open-upload-head">
+            <div>
+              <span class="pill">OPEN MEDIA &amp; FILE SLOTS</span>
+              <h2>Project Gallery &amp; File Downloads (Ready for Your Uploads)</h2>
+            </div>
+            <span class="muted">Folder paths: <code>assets/images/</code> &amp; <code>assets/files/</code></span>
+          </div>
+
+          <div class="grid-2">
+            <!-- Image Upload Slot -->
+            <div class="upload-dropzone">
+              <h3>1. Image &amp; Render Slots (<code>assets/images/</code>)</h3>
+              <p class="muted">Save your PNG/JPG renders into <code>assets/images/</code> and swap any placeholder <code>&lt;div class="media-placeholder"&gt;</code> with an <code>&lt;img src="assets/images/your-file.jpg" alt="..."&gt;</code> tag.</p>
+              <div class="mini-slot-grid">
+                <div class="mini-slot">[Render Slot 1]<br /><small>render-01.jpg</small></div>
+                <div class="mini-slot">[Render Slot 2]<br /><small>render-02.jpg</small></div>
+                <div class="mini-slot">[Prototype Slot 3]<br /><small>proto-03.jpg</small></div>
+              </div>
+            </div>
+
+            <!-- File Download Slot -->
+            <div class="upload-dropzone">
+              <h3>2. CAD, BOM &amp; PDF File Slots (<code>assets/files/</code>)</h3>
+              <p class="muted">Place your STEP, STL, ZIP, or PDF documentation files into <code>assets/files/</code> and link them below (or attach your Lemon Squeezy / Gumroad payment URL).</p>
+              <ul class="file-slot-list">
+                <li>
+                  <span><strong>File Slot A:</strong> <code>assets/files/cad-pack-01.zip</code> (STEP + STL + BOM)</span>
+                  <span class="chip">Placeholder</span>
+                </li>
+                <li>
+                  <span><strong>File Slot B:</strong> <code>assets/files/cad-pack-02.zip</code> (2D Drawing + 3D Print Guide)</span>
+                  <span class="chip">Placeholder</span>
+                </li>
+                <li>
+                  <span><strong>File Slot C:</strong> <code>assets/files/sample-datasheet.pdf</code> (Free Spec Sheet)</span>
+                  <span class="chip">Placeholder</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Godwin Victor &bull; M.Sc. Aerospace Engineering &bull; TU Braunschweig</span>
+      <div class="footer-actions">
+        <button type="button" data-modal-tab="contact">Contact</button>
+        <button type="button" data-modal-tab="legal">Impressum, Datenschutz &amp; AGB</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact & German Legal Modal -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modalTitle">Contact &amp; Legal Information</h2>
+        <button type="button" class="close-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="tabContactBtn">Contact</button>
+        <button type="button" class="btn btn-secondary" id="tabLegalBtn">Impressum / Datenschutz / AGB</button>
+      </div>
+
+      <div id="modalContactContent" class="modal-section">
+        <p><strong>Name:</strong> Godwin Victor</p>
+        <p><strong>Role:</strong> M.Sc. Aerospace Engineering &bull; X-Wing Platform Founder</p>
+        <p><strong>Email:</strong> godwin.victor@example.de (replace with your active email)</p>
+        <p><strong>Location:</strong> Germany (TU Braunschweig / EU)</p>
+      </div>
+
+      <div id="modalLegalContent" class="modal-section" style="display: none;">
+        <p><strong>Impressum (&sect; 5 DDG):</strong> Godwin Victor, Germany. Contact email: godwin.victor@example.de. Complete postal address and VAT/Kleinunternehmer details to be inserted prior to commercial checkout launch.</p>
+        <p style="margin-top: 8px;"><strong>Datenschutz (DSGVO):</strong> Static portfolio hosted on Cloudflare Pages without third-party ad trackers. Direct email inquiries are processed solely to respond to your message.</p>
+        <p style="margin-top: 8px;"><strong>AGB (Terms of Sale for Digital CAD Files):</strong> Paid CAD models are digital downloads intended for personal learning and 3D printing under the stated license once published; merchant-of-record checkout terms apply at purchase.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const panels = {
+        profile: document.getElementById("stage-profile"),
+        xwing: document.getElementById("stage-xwing"),
+        learn: document.getElementById("stage-learn")
+      };
+      const stageButtons = document.querySelectorAll("[data-stage]");
+
+      function switchStage(target) {
+        if (!panels[target]) return;
+
+        stageButtons.forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.stage === target);
+        });
+
+        Object.entries(panels).forEach(([key, panel]) => {
+          if (key === target) {
+            panel.classList.add("is-visible");
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                panel.classList.add("is-shown");
+              });
+            });
+          } else {
+            panel.classList.remove("is-shown");
+            setTimeout(() => {
+              if (!panel.classList.contains("is-shown")) {
+                panel.classList.remove("is-visible");
+              }
+            }, 320);
+          }
+        });
+      }
+
+      stageButtons.forEach((btn) => {
+        btn.addEventListener("click", () => switchStage(btn.dataset.stage));
+      });
+
+      document.querySelectorAll("[data-stage-link]").forEach((link) => {
+        link.addEventListener("click", (e) => {
+          e.preventDefault();
+          switchStage(link.dataset.stageLink);
+        });
+      });
+
+      // Expandable Drawers
+      function wireDrawer(toggleId, bodyId, extraButtonId) {
+        const body = document.getElementById(bodyId);
+        const primaryToggle = document.getElementById(toggleId);
+        const extraToggle = extraButtonId ? document.getElementById(extraButtonId) : null;
+
+        function setOpen(nextState) {
+          body.classList.toggle("is-open", nextState);
+          if (primaryToggle) primaryToggle.setAttribute("aria-expanded", String(nextState));
+          if (extraToggle) extraToggle.setAttribute("aria-expanded", String(nextState));
+        }
+
+        if (primaryToggle) {
+          primaryToggle.addEventListener("click", () => {
+            setOpen(!body.classList.contains("is-open"));
+          });
+        }
+        if (extraToggle) {
+          extraToggle.addEventListener("click", () => {
+            setOpen(!body.classList.contains("is-open"));
+          });
+        }
+      }
+
+      wireDrawer("toggleExperienceDrawer", "experienceDrawerBody", null);
+      wireDrawer("drawerRoadmapHeader", "roadmapDrawerBody", "toggleRoadmapDrawer");
+
+      // Coral-Red Line-and-Node Roadmap Graph (May 2026 - May 2028)
+      const milestones = [
+        {
+          label: "May 2026",
+          yVal: 220,
+          title: "May 2026 — Concept & Architecture Definition (Current)",
+          detail: "Defining airframe, power, components, electronics, payloads, wing configuration, and VTOL architecture."
+        },
+        {
+          label: "Aug 2026",
+          yVal: 340,
+          title: "Aug 2026 — Subsystem Trade-Offs & SLAM / Relay Scope",
+          detail: "Evaluating hybrid vs. micro jet propulsion, non-GPS SLAM sensors, and satellite-to-ground data survival."
+        },
+        {
+          label: "Nov 2026",
+          yVal: 480,
+          title: "Nov 2026 — Design Review & TU Braunschweig Innovation Hub Pitch",
+          detail: "Architectural design review and startup/incubation pitch at TU Braunschweig Innovation Hub."
+        },
+        {
+          label: "Mar 2027",
+          yVal: 620,
+          title: "Mar 2027 — Detailed Development & CAD / Bench Prototypes",
+          detail: "Detailed CAD, structural/thermal checks, folding hinge & VTOL/wing integration, and bench hardware builds."
+        },
+        {
+          label: "Oct 2027",
+          yVal: 790,
+          title: "Late 2027 — First Flight & System Integration",
+          detail: "First flight campaigns, GPS-denied SLAM validation, and satellite data-relay telemetry tests."
+        },
+        {
+          label: "May 2028",
+          yVal: 920,
+          title: "May 2028 — Final Product Version",
+          detail: "Refined production-ready X-wing platform and satellite relay configuration."
+        }
+      ];
+
+      const svg = document.getElementById("roadmapSvg");
+      const gridGroup = document.getElementById("roadmapGrid");
+      const lineEl = document.getElementById("roadmapLine");
+      const nodesGroup = document.getElementById("roadmapNodes");
+      const scrubLine = document.getElementById("scrubLine");
+      const readoutTitle = document.getElementById("readoutTitle");
+      const readoutDate = document.getElementById("readoutDate");
+      const readoutDetail = document.getElementById("readoutDetail");
+
+      const leftX = 56;
+      const rightX = 844;
+      const topY = 30;
+      const bottomY = 172;
+
+      const points = milestones.map((m, idx) => {
+        const x = leftX + (idx / (milestones.length - 1)) * (rightX - leftX);
+        const ratio = (m.yVal - 100) / 900;
+        const y = bottomY - ratio * (bottomY - topY);
+        return { ...m, x, y };
+      });
+
+      lineEl.setAttribute("points", points.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" "));
+
+      points.forEach((p, i) => {
+        const tick = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        tick.setAttribute("x1", p.x);
+        tick.setAttribute("y1", bottomY);
+        tick.setAttribute("x2", p.x);
+        tick.setAttribute("y2", bottomY + 5);
+        tick.setAttribute("stroke", "#94a3b8");
+        tick.setAttribute("stroke-width", "1.2");
+        gridGroup.appendChild(tick);
+
+        const lbl = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        lbl.setAttribute("x", p.x);
+        lbl.setAttribute("y", bottomY + 20);
+        lbl.setAttribute("text-anchor", "middle");
+        lbl.setAttribute("font-size", "11");
+        lbl.setAttribute("fill", "#475569");
+        lbl.textContent = p.label;
+        gridGroup.appendChild(lbl);
+
+        const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        circle.setAttribute("cx", p.x);
+        circle.setAttribute("cy", p.y);
+        circle.setAttribute("r", i === 0 ? "6.5" : "5.5");
+        circle.setAttribute("fill", "#e74c3c");
+        circle.setAttribute("stroke", "#ffffff");
+        circle.setAttribute("stroke-width", "2");
+        circle.style.cursor = "pointer";
+        circle.addEventListener("mouseenter", () => setReadout(p));
+        circle.addEventListener("click", () => setReadout(p));
+        nodesGroup.appendChild(circle);
+      });
+
+      function setReadout(p) {
+        readoutTitle.textContent = p.title;
+        readoutDate.textContent = p.label;
+        readoutDetail.textContent = p.detail;
+        scrubLine.setAttribute("x1", p.x);
+        scrubLine.setAttribute("x2", p.x);
+      }
+
+      function handlePointerMove(e) {
+        const rect = svg.getBoundingClientRect();
+        if (!rect.width) return;
+        const svgX = ((e.clientX - rect.left) / rect.width) * 880;
+        const clampedX = Math.max(leftX, Math.min(rightX, svgX));
+        scrubLine.setAttribute("x1", clampedX);
+        scrubLine.setAttribute("x2", clampedX);
+
+        let nearest = points[0];
+        let bestDist = Infinity;
+        points.forEach((p) => {
+          const d = Math.abs(p.x - clampedX);
+          if (d < bestDist) {
+            bestDist = d;
+            nearest = p;
+          }
+        });
+        readoutTitle.textContent = nearest.title;
+        readoutDate.textContent = nearest.label;
+        readoutDetail.textContent = nearest.detail;
+      }
+
+      svg.addEventListener("mousemove", handlePointerMove);
+      svg.addEventListener("touchmove", (e) => {
+        if (e.touches && e.touches[0]) handlePointerMove(e.touches[0]);
+      }, { passive: true });
+
+      // Modal Controls
+      const modal = document.getElementById("infoModal");
+      const contactTab = document.getElementById("tabContactBtn");
+      const legalTab = document.getElementById("tabLegalBtn");
+      const contactBox = document.getElementById("modalContactContent");
+      const legalBox = document.getElementById("modalLegalContent");
+
+      function openModal(tab) {
+        modal.classList.add("is-open");
+        const showLegal = tab === "legal";
+        contactBox.style.display = showLegal ? "none" : "block";
+        legalBox.style.display = showLegal ? "block" : "none";
+        contactTab.className = showLegal ? "btn btn-secondary" : "btn btn-primary";
+        legalTab.className = showLegal ? "btn btn-primary" : "btn btn-secondary";
+      }
+
+      document.getElementById("openContactModal").addEventListener("click", () => openModal("contact"));
+      document.getElementById("openInquiryFromLearn").addEventListener("click", () => openModal("contact"));
+      document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("is-open"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("is-open");
+      });
+      contactTab.addEventListener("click", () => openModal("contact"));
+      legalTab.addEventListener("click", () => openModal("legal"));
+
+      document.querySelectorAll("[data-modal-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.modalTab));
+      });
+    })();
+  </script>
+</body>
+</html>
